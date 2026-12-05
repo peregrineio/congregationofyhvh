@@ -42,7 +42,7 @@ export function UpcomingShabbat() {
               THIS WEEK&rsquo;S SHABBAT
             </h2>
             <p className="mt-3 font-scripture text-base italic text-white/60 md:text-lg">
-              As the sun sets, the sacred begins.
+              As the sun rises, the sacred begins.
             </p>
           </div>
         </FadeIn>

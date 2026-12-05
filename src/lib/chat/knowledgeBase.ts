@@ -257,7 +257,7 @@ export const faqPatterns: KBEntry[] = [
     ],
     keywords: ["saturday", "sunday", "sabbath", "shabbat", "seventh", "day", "friday"],
     response:
-      "We observe the biblical Shabbat (Sabbath), which begins on Friday evening and ends on Saturday evening.\n\nThe Shabbat was established by YHVH at creation and is one of the Ten Commandments. We honor this appointed time as an act of obedience and worship.",
+      "We observe the biblical Shabbat (Sabbath), which begins Saturday morning at sunrise and ends Sunday morning at sunrise.\n\nThe Shabbat was established by YHVH at creation and is one of the Ten Commandments. We honor this appointed time as an act of obedience and worship.",
     quickReplies: ["Service times", "What to expect"],
     boostOn: ["/shabbat"],
   },

@@ -324,7 +324,7 @@ export const FAQ_ITEMS: FAQItem[] = [
     question: "Why do you meet on Saturday instead of Sunday?",
     category: "Worship & Shabbat",
     answer:
-      "We observe the biblical Shabbat (Sabbath), which begins on Friday evening and ends on Saturday evening. The Shabbat was established by YHVH at creation and is one of the Ten Commandments. We honor this appointed time as an act of obedience and worship.",
+      "We observe the biblical Shabbat (Sabbath), which begins Saturday morning at sunrise and ends Sunday morning at sunrise. The Shabbat was established by YHVH at creation and is one of the Ten Commandments. We honor this appointed time as an act of obedience and worship.",
   },
   {
     question: "What should I expect at a Shabbat service?",
