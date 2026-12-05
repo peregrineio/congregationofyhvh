@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 // conversation in the visitor's own browser for 7 days, and there are no
 // analytics or advertising cookies.
 // Set to the merge date at go-live step L7 (the online-giving text below takes effect then).
-const EFFECTIVE = "12 November 2026";
+const EFFECTIVE = "5 December 2026";
 
 const sections: { title: string; body: React.ReactNode }[] = [
   {
@@ -60,6 +60,27 @@ const sections: { title: string; body: React.ReactNode }[] = [
         <p>
           <strong>Prayer requests</strong> are shared only with the pastor and the board. Please
           leave out medical details or anything you would not want written down.
+        </p>
+      </>
+    ),
+  },
+  {
+    title: "Gifts sent by Zelle",
+    body: (
+      <>
+        <p>Gifts sent by Zelle appear in the church&apos;s own bank records.</p>
+        <p>
+          The church uses Plaid to read its own bank account for bookkeeping. Plaid shares the
+          account&apos;s transactions with the church; it does not give the church anyone&apos;s bank
+          password or account number.
+        </p>
+        <p>
+          For each Zelle gift the church keeps the sender&apos;s name, the amount, the date and the
+          Zelle confirmation number as a gift record.
+        </p>
+        <p>
+          That information is used only for gift records and giving statements. It is never used for
+          mailing lists or outreach.
         </p>
       </>
     ),
